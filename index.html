@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find board exam previous year question papers and study materials.">
+  <title>BoardQuestionPaper | Previous Year Papers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">BQ</span><span>BoardQuestion<span class="accent">Paper</span></span></a>
+    <nav><a href="#papers" data-i18n="papersNav">Question Papers</a><a href="#about" data-i18n="aboutNav">About</a></nav>
+    <select id="language" aria-label="Website language">
+      <option value="en">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option>
+    </select>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow" data-i18n="eyebrow">YOUR EXAM PREPARATION HUB</span>
+        <h1 data-i18n="heroTitle">Prepare smarter.<br><span>Score with confidence.</span></h1>
+        <p data-i18n="heroText">Find previous year question papers and study resources for major school boards, all in one place.</p>
+        <a class="primary-btn" href="#papers" data-i18n="explore">Explore papers <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="paper paper-back"></div><div class="paper paper-front">
+          <div class="paper-line short"></div><div class="paper-title">QUESTION<br>PAPER</div>
+          <div class="paper-line"></div><div class="paper-line"></div><div class="paper-line small"></div>
+          <div class="paper-stamp">PREPARE<br> • PRACTICE •<br> PROGRESS</div>
+        </div>
+        <div class="floating-chip chip-one">SSC · HSC</div><div class="floating-chip chip-two">PDF ↓</div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Website features">
+      <div><strong>Multiple</strong><span data-i18n="boards">Boards</span></div>
+      <div><strong>10th & 12th</strong><span data-i18n="classes">Classes</span></div>
+      <div><strong>3</strong><span data-i18n="languages">Languages</span></div>
+      <div><strong>PDF</strong><span data-i18n="downloads">Downloads</span></div>
+    </section>
+
+    <section class="paper-section" id="papers">
+      <div class="section-heading">
+        <div><span class="eyebrow" data-i18n="library">THE PAPER LIBRARY</span><h2 data-i18n="findTitle">Find your question paper</h2><p data-i18n="findText">Choose your board, class, subject and year.</p></div>
+      </div>
+      <div class="filters">
+        <label><span data-i18n="boardLabel">Board</span><select id="board"><option value="">All boards</option><option>Maharashtra SSC</option><option>Maharashtra HSC</option><option>CBSE</option><option>Other State Board</option></select></label>
+        <label><span data-i18n="classLabel">Class</span><select id="class"><option value="">All classes</option><option>10</option><option>12</option></select></label>
+        <label><span data-i18n="subjectLabel">Subject</span><select id="subject"><option value="">All subjects</option></select></label>
+        <label><span data-i18n="yearLabel">Year</span><select id="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option></select></label>
+        <label class="search-label"><span data-i18n="searchLabel">Search</span><input id="search" type="search" placeholder="Search papers..."></label>
+        <button id="reset" class="reset-btn" type="button" data-i18n="reset">Reset</button>
+      </div>
+      <div class="result-row"><span id="resultCount">0 papers</span><span data-i18n="verifiedNote">Only listed PDFs appear here.</span></div>
+      <div id="paperGrid" class="paper-grid"></div>
+      <div id="emptyState" class="empty-state"><div class="empty-icon">⌕</div><h3 data-i18n="emptyTitle">Your paper library is ready</h3><p data-i18n="emptyText">Question papers will appear here when PDF links are added to the website catalogue.</p></div>
+    </section>
+
+    <section class="notice" id="about"><div class="notice-icon">✦</div><div><h3 data-i18n="noticeTitle">A better way to prepare</h3><p data-i18n="noticeText">Use previous year papers to understand exam patterns and practise. Always check your board's official syllabus and announcements.</p></div></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">BQ</span><span>BoardQuestion<span class="accent">Paper</span></span></a><p>© <span id="currentYear"></span> BoardQuestionPaper. Built for learners.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
